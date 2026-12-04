@@ -1,3 +1,8 @@
+<!-- moved-to-tangled -->
+> [!IMPORTANT]
+> **This repository has moved to [tangled.org/samantha.wiki/buildinglink-integration](https://tangled.org/samantha.wiki/buildinglink-integration).**
+> This GitHub copy is archived and no longer updated.
+
 # Notice
 
 The component and platforms in this repository are not meant to be used by a
